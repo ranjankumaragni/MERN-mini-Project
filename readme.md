@@ -1,29 +1,40 @@
-# MERN File Share (minimal)
+# 📁 Mini MERN File Upload Project
 
-This project is a minimal MERN application that allows users to upload a file which is saved on the server and recorded in MongoDB. After upload the user is redirected to a page where the file can be viewed or downloaded.
+A **Mini MERN Stack application** that allows users to upload files, store their URLs securely in a cloud server, save metadata in MongoDB, and view the uploaded files on a separate page.
 
-Quick start
+---
 
-1. Ensure MongoDB is running locally or provide a `MONGO_URI`.
+## 🚀 Features
 
-2. Install and run the server:
+- 📤 Upload files from the frontend
+- ☁️ Store uploaded files on a cloud server
+- 🔗 Save file URLs in MongoDB
+- 📄 Display uploaded files on a new page
+- ⚡ Fast and responsive UI
+- 🔒 Secure backend APIs
 
-```powershell
-cd "c:\Users\ranja\MERN mini Project\server"
-npm install
-cp .env.example .env
-# edit .env if needed
-npm run dev
-```
+---
 
-3. Install and run the client (development):
+## 🛠️ Tech Stack
 
-```powershell
-cd "c:\Users\ranja\MERN mini Project\client"
-npm install
-npm run dev
-```
+### Frontend
+- React.js
+- HTML5
+- CSS3
+- Axios
 
-Notes
-- Uploaded files are stored in `server/uploads` and metadata in MongoDB.
-- The server exposes `POST /api/upload` and a view page at `/view/:id`.
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+- Mongoose
+
+### Cloud Storage
+- Cloud-based file storage (URL-based storage)
+
+---
+
+## 📂 Project Structure
+
